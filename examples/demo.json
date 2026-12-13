@@ -1,0 +1,15 @@
+{
+  "required": [
+    "depth",
+    "rgb"
+  ],
+  "episodes": [
+    {
+      "id": "a",
+      "counts": {
+        "rgb": 0,
+        "pose": 5
+      }
+    }
+  ]
+}

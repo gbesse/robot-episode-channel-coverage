@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-episode-channel-coverage"
+version = "0.1.0a1"
+description = "FR: Détecter les canaux capteurs manquants par épisode | EN: Find missing sensor channels by episode | ES: Encontrar canales de sensores faltantes por episodio"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+robot-episode-channel-coverage = "robot_episode_channel_coverage.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["robot_episode_channel_coverage*"]
